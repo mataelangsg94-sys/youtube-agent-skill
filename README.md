@@ -63,6 +63,22 @@ because you have to say the words out loud.
 | `/yt-chapters` | Chapters from a transcript, validated against YouTube's own rules so they render. |
 | `/yt-audit` | The whole channel, ending in ONE fix rather than twenty. |
 
+### Bonus: `/video-cerita-animasi` (Bahasa Indonesia)
+
+Membuat Shorts vertikal 1080×1920 bergaya cerita animasi 3D: tokoh stik berkepala bulat, robot
+berkepala TV, narasi cepat, subtitle karaoke kuning, dan musik latar orisinal. Claude menulis naskah
+dan daftar adegan (`proyek.json`), lalu satu perintah merender semuanya menjadi MP4:
+
+```bash
+sh skills/video-cerita-animasi/scripts/siapkan.sh --pasang      # sekali: Node, ffmpeg, Python, Chromium
+python3 skills/video-cerita-animasi/scripts/buat_video.py video-saya/proyek.json --pratinjau
+python3 skills/video-cerita-animasi/scripts/buat_video.py video-saya/proyek.json
+```
+
+Suara: edge-tts (gratis), ElevenLabs, atau rekaman sendiri. Tidak seperti skill lain di atas, skill
+ini butuh Node 18+, ffmpeg, numpy, Pillow, dan Playwright. Panduan lengkap:
+[`skills/video-cerita-animasi/SKILL.md`](skills/video-cerita-animasi/SKILL.md).
+
 ## The six tools
 
 Every one of these runs on a clean Python 3 with no dependencies. They are the reason the skills are

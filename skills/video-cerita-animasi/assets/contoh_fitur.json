@@ -1,0 +1,365 @@
+{
+ "judul": "Contoh fitur (tanpa narasi): perahu, asap, api, jejak, kabel, papan tulis",
+ "maskot": {
+  "jenis": "orang",
+  "badan": "#e8742a",
+  "topi": "bucket",
+  "warnaTopi": "#2a5bd7",
+  "lambang": "★",
+  "warnaLambang": "#ffffff",
+  "warnaSimbol": "#2a5bd7"
+ },
+ "adegan": [
+  {
+   "latar": "padang",
+   "durasi": 3,
+   "tokoh": [
+    {
+     "id": "maskot",
+     "x": 0,
+     "z": 0,
+     "aksi": "bicara",
+     "ekspresi": "datar"
+    },
+    {
+     "id": "robot",
+     "jenis": "robot",
+     "x": -1.6,
+     "z": -0.8,
+     "wajah": "senyum"
+    },
+    {
+     "id": "a",
+     "x": 1.4,
+     "z": -1.0,
+     "rambut": "jabrik",
+     "warnaRambut": "#222"
+    },
+    {
+     "id": "b",
+     "x": 2.3,
+     "z": -1.6,
+     "badan": "#f2c230",
+     "rambut": "keriting"
+    }
+   ],
+   "kamera": {
+    "fokus": "maskot",
+    "ukuran": "sedang",
+    "gerak": "dorong",
+    "tinggi": "bawah"
+   }
+  },
+  {
+   "latar": "lab",
+   "durasi": 3,
+   "opsiLatar": {
+    "gayaMonitor": "hitung",
+    "peringatan": "PERINGATAN: SISTEM AKAN DIMATIKAN"
+   },
+   "props": [
+    {
+     "id": "meja",
+     "jenis": "meja",
+     "x": 0,
+     "z": 0.2
+    },
+    {
+     "jenis": "laptop",
+     "di": "meja",
+     "x": -0.4,
+     "rot": 20
+    },
+    {
+     "jenis": "tombol_merah",
+     "di": "meja",
+     "x": 0.5
+    },
+    {
+     "jenis": "cangkir",
+     "di": "meja",
+     "x": -0.8,
+     "z": 0.2
+    }
+   ],
+   "tokoh": [
+    {
+     "id": "ilmuwan",
+     "x": -1.3,
+     "z": 0.5,
+     "pakaian": "jas_lab",
+     "rambut": "uban",
+     "kacamata": true,
+     "ekspresi": "kaget",
+     "aksi": "kaget"
+    },
+    {
+     "id": "robot",
+     "jenis": "robot",
+     "x": 0.3,
+     "z": -0.6,
+     "wajah": "sinis"
+    },
+    {
+     "id": "peneliti",
+     "x": 1.5,
+     "z": 0.6,
+     "rambut": "keriting",
+     "ekspresi": "sinis",
+     "aksi": "silang"
+    }
+   ],
+   "kamera": {
+    "fokus": [
+     "ilmuwan",
+     "peneliti"
+    ],
+    "ukuran": "sedang",
+    "gerak": "orbit",
+    "tinggi": "atas"
+   }
+  },
+  {
+   "latar": "kamar_gelap",
+   "durasi": 3,
+   "tokoh": [
+    {
+     "id": "robot",
+     "jenis": "robot",
+     "x": 1.6,
+     "z": -3.2,
+     "layar": "#ffd84a",
+     "wajah": "fokus",
+     "aksi": "ketik",
+     "hadap": 180
+    },
+    {
+     "id": "anak",
+     "x": -0.6,
+     "z": -0.5,
+     "topi": "kupluk",
+     "warnaTopi": "#e8742a",
+     "badan": "#6b3fa0",
+     "ekspresi": "serius",
+     "aksi": "pikir"
+    }
+   ],
+   "kamera": {
+    "fokus": "anak",
+    "ukuran": "dekat",
+    "gerak": "geser_kanan",
+    "sudut": 15
+   }
+  },
+  {
+   "latar": "danau",
+   "durasi": 3,
+   "props": [
+    {
+     "id": "p1",
+     "jenis": "perahu",
+     "warna": "#ff8a2a",
+     "gerak": {
+      "jenis": "lingkaran",
+      "pusat": [
+       0,
+       -2
+      ],
+      "radius": 2.2,
+      "putaran": 0.6
+     }
+    },
+    {
+     "id": "p2",
+     "jenis": "perahu",
+     "warna": "#2b7de9",
+     "x": -3,
+     "z": -6,
+     "gerak": {
+      "jenis": "maju",
+      "kecepatan": -1.0
+     },
+     "rot": 180
+    },
+    {
+     "jenis": "garis_finis",
+     "x": -3,
+     "z": -14
+    }
+   ],
+   "tokoh": [
+    {
+     "id": "robot",
+     "jenis": "robot",
+     "naik": "p1",
+     "wajah": "senang"
+    },
+    {
+     "id": "pembalap",
+     "naik": "p2",
+     "topi": "helm",
+     "warnaTopi": "#e0242c"
+    }
+   ],
+   "efek": [
+    {
+     "jenis": "asap",
+     "ikut": "p1"
+    },
+    {
+     "jenis": "api",
+     "ikut": "p1",
+     "geser": [
+      0,
+      0.5,
+      -1.0
+     ]
+    },
+    {
+     "jenis": "jejak",
+     "ikut": "p1"
+    }
+   ],
+   "kamera": {
+    "dari": [
+     3.5,
+     3.2,
+     5
+    ],
+    "ke": [
+     2.5,
+     2.6,
+     4
+    ],
+    "lihat": [
+     0,
+     0.5,
+     -2
+    ]
+   }
+  },
+  {
+   "latar": "kamar_tidur",
+   "durasi": 3,
+   "tokoh": [
+    {
+     "id": "anak",
+     "jenis": "anak",
+     "x": 0.2,
+     "z": 0.6,
+     "rambut": "jabrik",
+     "pakaian": "garis",
+     "badan": "#e9e2b0",
+     "ekspresi": "senang",
+     "aksi": "lambai"
+    },
+    {
+     "id": "ibu",
+     "x": 1.6,
+     "z": -0.6,
+     "rambut": "sanggul",
+     "warnaRambut": "#2a1a10",
+     "badan": "#c0392b",
+     "ekspresi": "marah",
+     "aksi": "pinggang"
+    }
+   ],
+   "kamera": {
+    "fokus": [
+     "anak",
+     "ibu"
+    ],
+    "ukuran": "sedang",
+    "gerak": "tarik"
+   }
+  },
+  {
+   "latar": "kelas",
+   "durasi": 3,
+   "opsiLatar": {
+    "judulPapan": "bagi AI:",
+    "teksPapan": [
+     "[AI] → MATI → !tugas gagal"
+    ]
+   },
+   "tokoh": [
+    {
+     "id": "ilmuwan",
+     "x": 1.8,
+     "z": -2.5,
+     "pakaian": "jas_lab",
+     "rambut": "uban",
+     "kacamata": true,
+     "aksi": "tunjuk",
+     "tangan": "kiri",
+     "hadap": -30
+    },
+    {
+     "id": "p",
+     "x": -1.5,
+     "z": -2.0,
+     "rambut": "keriting",
+     "hadap": 160
+    }
+   ],
+   "kamera": {
+    "fokus": [
+     0.2,
+     1.6,
+     -3
+    ],
+    "ukuran": "lebar",
+    "gerak": "dorong"
+   }
+  },
+  {
+   "latar": "malam",
+   "durasi": 3,
+   "opsiLatar": {
+    "tinggiRumput": 0.8
+   },
+   "props": [
+    {
+     "jenis": "kabel",
+     "dari": [
+      0.95,
+      0.9,
+      -0.2
+     ],
+     "ke": [
+      3.5,
+      0.3,
+      -1
+     ]
+    }
+   ],
+   "tokoh": [
+    {
+     "id": "maskot",
+     "x": -0.8,
+     "z": 0,
+     "ekspresi": "sedih",
+     "aksi": "tarik",
+     "hadap": 60
+    },
+    {
+     "id": "robot",
+     "jenis": "robot",
+     "x": 0.8,
+     "z": -0.2,
+     "wajah": "datar",
+     "hadap": -20
+    }
+   ],
+   "kamera": {
+    "fokus": [
+     "maskot",
+     "robot"
+    ],
+    "ukuran": "sedang",
+    "gerak": "tarik",
+    "tinggi": "bawah"
+   }
+  }
+ ]
+}
