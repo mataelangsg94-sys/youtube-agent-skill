@@ -1,0 +1,410 @@
+{
+ "judul": "Kenapa Kita Suka Menunda?",
+ "maskot": {
+  "jenis": "orang",
+  "badan": "#e8742a",
+  "topi": "bucket",
+  "warnaTopi": "#2a5bd7",
+  "lambang": "★",
+  "warnaLambang": "#ffffff",
+  "warnaSimbol": "#2a5bd7"
+ },
+ "suara": {
+  "tts": "edge",
+  "suara": "id-ID-ArdiNeural",
+  "kecepatan": "+12%"
+ },
+ "musik": {
+  "suasana": "misteri",
+  "seed": 3,
+  "volume": 0.13
+ },
+ "adegan": [
+  {
+   "teks": "Semua orang bilang, kalau malas, tinggal paksa diri saja. Tapi kenyataannya?",
+   "latar": "padang",
+   "tokoh": [
+    {
+     "id": "maskot",
+     "x": 0,
+     "z": 0,
+     "aksi": "bicara",
+     "ekspresi": "datar"
+    },
+    {
+     "id": "robot",
+     "jenis": "robot",
+     "x": -1.5,
+     "z": -1.0,
+     "wajah": "senyum"
+    },
+    {
+     "id": "teman1",
+     "x": 1.3,
+     "z": -1.1,
+     "rambut": "jabrik",
+     "warnaRambut": "#2a2a2a",
+     "badan": "#f2c230"
+    },
+    {
+     "id": "teman2",
+     "x": 2.2,
+     "z": -1.8,
+     "rambut": "keriting"
+    }
+   ],
+   "kamera": {
+    "fokus": [
+     "maskot",
+     "teman1"
+    ],
+    "ukuran": "sedang",
+    "gerak": "dorong",
+    "tinggi": "bawah"
+   }
+  },
+  {
+   "teks": "Para peneliti menemukan hal aneh. Menunda ternyata bukan soal malas.",
+   "latar": "lab",
+   "opsiLatar": {
+    "gayaMonitor": "grafik",
+    "teksMonitor": [
+     "STUDI MENUNDA - sesi 7"
+    ]
+   },
+   "props": [
+    {
+     "id": "meja",
+     "jenis": "meja",
+     "x": 0,
+     "z": 0
+    },
+    {
+     "jenis": "laptop",
+     "di": "meja",
+     "x": 0.3,
+     "rot": -15
+    },
+    {
+     "jenis": "kertas",
+     "di": "meja",
+     "x": -0.5
+    },
+    {
+     "jenis": "cangkir",
+     "di": "meja",
+     "x": -0.8,
+     "z": 0.2
+    }
+   ],
+   "tokoh": [
+    {
+     "id": "ilmuwan",
+     "x": -1.1,
+     "z": 0.7,
+     "pakaian": "jas_lab",
+     "rambut": "uban",
+     "kacamata": true,
+     "ekspresi": "kaget",
+     "aksi": "kaget"
+    },
+    {
+     "id": "peneliti",
+     "x": 1.2,
+     "z": 0.8,
+     "rambut": "keriting",
+     "ekspresi": "bingung",
+     "aksi": "garuk"
+    }
+   ],
+   "efek": [
+    {
+     "jenis": "tanda",
+     "ikut": "ilmuwan",
+     "teks": "!",
+     "mulai": 0.4
+    }
+   ],
+   "kamera": {
+    "fokus": [
+     "ilmuwan",
+     "peneliti"
+    ],
+    "ukuran": "sedang",
+    "gerak": "orbit",
+    "tinggi": "atas"
+   }
+  },
+  {
+   "teks": "Lihat Budi. Tugasnya dikumpulkan besok pagi, tapi dia malah main game sampai larut malam.",
+   "latar": "kamar_gelap",
+   "opsiLatar": {
+    "teksArcade": "BLOK SERU"
+   },
+   "props": [
+    {
+     "jenis": "jam_dinding",
+     "dinding": "belakang",
+     "x": -2.6,
+     "y": 3.0,
+     "jam": 11.9
+    }
+   ],
+   "tokoh": [
+    {
+     "id": "budi",
+     "x": 2.1,
+     "z": -2.9,
+     "topi": "kupluk",
+     "warnaTopi": "#e8742a",
+     "badan": "#6b3fa0",
+     "ekspresi": "senang",
+     "aksi": "ketik",
+     "hadap": 180
+    },
+    {
+     "id": "robot",
+     "jenis": "robot",
+     "x": 0.7,
+     "z": -1.0,
+     "layar": "#ffd84a",
+     "wajah": "sinis",
+     "hadap": "kamera"
+    }
+   ],
+   "kamera": {
+    "fokus": [
+     "budi",
+     "robot"
+    ],
+    "ukuran": "sedang",
+    "gerak": "geser_kanan",
+    "sudut": -10,
+    "tinggi": "atas"
+   }
+  },
+  {
+   "teks": "Paginya? Panik. Tugas belum disentuh sama sekali.",
+   "latar": "kamar_gelap",
+   "opsiLatar": {
+    "arcade": false
+   },
+   "props": [
+    {
+     "id": "meja",
+     "jenis": "meja_kayu",
+     "x": 0,
+     "z": -0.6,
+     "panjang": 1.4
+    },
+    {
+     "jenis": "laptop",
+     "di": "meja",
+     "x": 0,
+     "layar": "#f4f4f4",
+     "teks": "0 kata"
+    },
+    {
+     "jenis": "lampu_meja",
+     "di": "meja",
+     "x": -0.5
+    }
+   ],
+   "tokoh": [
+    {
+     "id": "budi",
+     "x": 0,
+     "z": 0.25,
+     "topi": "kupluk",
+     "warnaTopi": "#e8742a",
+     "badan": "#6b3fa0",
+     "ekspresi": "takut",
+     "aksi": "kaget",
+     "hadap": 180
+    }
+   ],
+   "efek": [
+    {
+     "jenis": "tanda",
+     "ikut": "budi",
+     "teks": "!!",
+     "warna": "merah",
+     "mulai": 0.3
+    }
+   ],
+   "kamera": {
+    "fokus": "budi",
+    "ukuran": "dekat",
+    "gerak": "dorong",
+    "sudut": 160,
+    "kekuatan": 1.5
+   }
+  },
+  {
+   "teks": "Ibarat kamar berantakan: makin lama dibiarkan, makin berat rasanya untuk mulai membereskan.",
+   "latar": "kamar_tidur",
+   "props": [
+    {
+     "jenis": "mainan",
+     "x": 0.4,
+     "z": 0.6,
+     "jumlah": 16,
+     "sebar": 2.8
+    }
+   ],
+   "tokoh": [
+    {
+     "id": "anak",
+     "jenis": "anak",
+     "x": -0.3,
+     "z": 0.9,
+     "rambut": "jabrik",
+     "pakaian": "garis",
+     "badan": "#e9e2b0",
+     "ekspresi": "sedih",
+     "aksi": "garuk"
+    },
+    {
+     "id": "ibu",
+     "x": 1.5,
+     "z": -0.4,
+     "rambut": "sanggul",
+     "warnaRambut": "#2a1a10",
+     "badan": "#c0392b",
+     "ekspresi": "marah",
+     "aksi": "pinggang"
+    }
+   ],
+   "kamera": {
+    "fokus": [
+     "anak",
+     "ibu"
+    ],
+    "ukuran": "sedang",
+    "gerak": "tarik"
+   }
+  },
+  {
+   "teks": "Penyebabnya sederhana. Otak memilih rasa nyaman sekarang, daripada hadiah di masa depan.",
+   "latar": "kelas",
+   "opsiLatar": {
+    "judulPapan": "otak kita:",
+    "teksPapan": [
+     "[nyaman sekarang] → MENANG",
+     "!hadiah nanti → kalah"
+    ]
+   },
+   "tokoh": [
+    {
+     "id": "ilmuwan",
+     "x": 1.35,
+     "z": -2.4,
+     "pakaian": "jas_lab",
+     "rambut": "uban",
+     "kacamata": true,
+     "aksi": "tunjuk",
+     "tangan": "kiri",
+     "hadap": -35,
+     "ekspresi": "serius"
+    },
+    {
+     "id": "peneliti",
+     "x": -1.2,
+     "z": -2.0,
+     "rambut": "keriting",
+     "hadap": 160
+    }
+   ],
+   "kamera": {
+    "fokus": [
+     0.2,
+     1.7,
+     -3
+    ],
+    "ukuran": "lebar",
+    "gerak": "dorong"
+   }
+  },
+  {
+   "teks": "Semakin berat tugasnya, semakin besar dorongan untuk kabur.",
+   "latar": "studio",
+   "opsiLatar": {
+    "warna": "#2b3a67",
+    "warna2": "#121a38"
+   },
+   "props": [
+    {
+     "jenis": "grafik_batang",
+     "x": 0.55,
+     "z": -0.6,
+     "nilai": [
+      1,
+      2.2,
+      3.6
+     ],
+     "label": [
+      "RINGAN",
+      "SEDANG",
+      "BERAT"
+     ],
+     "warna": [
+      "#7ee787",
+      "#ffd34d",
+      "#ff6b6b"
+     ]
+    }
+   ],
+   "tokoh": [
+    {
+     "id": "maskot",
+     "x": -0.95,
+     "z": 0.3,
+     "aksi": "tunjuk",
+     "hadap": 35,
+     "ekspresi": "serius"
+    }
+   ],
+   "kamera": {
+    "fokus": [
+     0,
+     1.3,
+     -0.3
+    ],
+    "ukuran": "lebar",
+    "gerak": "naik",
+    "jarak": 0.8
+   }
+  },
+  {
+   "teks": "Jadi lain kali kamu menunda, jangan salahkan diri. Mulai saja lima menit, dan lihat apa yang terjadi.",
+   "latar": "padang_sore",
+   "tokoh": [
+    {
+     "id": "maskot",
+     "x": -0.5,
+     "z": 0,
+     "aksi": "lambai",
+     "ekspresi": "senyum",
+     "hadap": 20
+    },
+    {
+     "id": "robot",
+     "jenis": "robot",
+     "x": 0.8,
+     "z": -0.4,
+     "wajah": "senyum",
+     "hadap": -20
+    }
+   ],
+   "kamera": {
+    "fokus": [
+     "maskot",
+     "robot"
+    ],
+    "ukuran": "sedang",
+    "gerak": "tarik",
+    "tinggi": "bawah"
+   }
+  }
+ ]
+}
